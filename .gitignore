@@ -1,8 +1,12 @@
+
 __pycache__/
-*.pyc
-venv/
+*.py[cod]
 .venv/
+venv/
 .env
-.idea/
 .vscode/
+.idea/
+*.log
 .DS_Store
+.organizer_reports/
+
